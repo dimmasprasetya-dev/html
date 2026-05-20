@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SITTA UT – Sistem Informasi Tiras & Transaksi Bahan Ajar</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .hero {
+      background: linear-gradient(135deg, #1a56db 0%, #6366f1 60%, #8b5cf6 100%);
+      min-height: calc(100vh - 64px);
+      display: flex; align-items: center; justify-content: center;
+      padding: 3rem 2rem;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at 20% 50%, rgba(255,255,255,0.07) 0%, transparent 60%),
+                  radial-gradient(ellipse at 80% 20%, rgba(255,255,255,0.05) 0%, transparent 50%);
+    }
+    .hero-inner { text-align: center; color: white; position: relative; max-width: 760px; }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25);
+      padding: 6px 16px; border-radius: 99px;
+      font-size: 0.8rem; font-weight: 600;
+      margin-bottom: 1.5rem; backdrop-filter: blur(8px);
+    }
+    .hero h1 {
+      font-size: 3rem; font-weight: 800;
+      line-height: 1.1; letter-spacing: -1px;
+      margin-bottom: 1rem;
+    }
+    .hero h1 span { color: #fbbf24; }
+    .hero p {
+      font-size: 1.05rem; opacity: 0.88; line-height: 1.7;
+      max-width: 560px; margin: 0 auto 2.5rem;
+    }
+    .hero-cards {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 1rem; margin-top: 2.5rem; max-width: 600px; margin-inline: auto;
+    }
+    .hero-card {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.2);
+      border-radius: 16px; padding: 1.5rem 1.75rem;
+      text-align: left; backdrop-filter: blur(8px);
+      transition: transform 0.2s, background 0.2s;
+      text-decoration: none; color: white;
+      display: block;
+    }
+    .hero-card:hover { transform: translateY(-4px); background: rgba(255,255,255,0.18); }
+    .hero-card-icon { font-size: 2rem; margin-bottom: 0.75rem; }
+    .hero-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
+    .hero-card p  { font-size: 0.8rem; opacity: 0.8; line-height: 1.5; margin: 0; }
+    .hero-card .arrow {
+      display: inline-block; margin-top: 1rem;
+      font-size: 0.8rem; font-weight: 700;
+      background: rgba(255,255,255,0.2); border-radius: 20px;
+      padding: 4px 12px;
+    }
+
+    .info-section { padding: 4rem 2rem; max-width: 1000px; margin: 0 auto; }
+    .info-section h2 { font-size: 1.5rem; font-weight: 800; color: var(--text); margin-bottom: 1.5rem; text-align: center; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+    .feature-card {
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.25rem;
+      box-shadow: var(--shadow-sm);
+    }
+    .feature-icon { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    .feature-card h4 { font-size: 0.9rem; font-weight: 700; margin-bottom: 6px; }
+    .feature-card p  { font-size: 0.8rem; color: var(--text-muted); line-height: 1.6; }
+
+    footer {
+      background: var(--text); color: rgba(255,255,255,0.7);
+      text-align: center; padding: 1.5rem;
+      font-size: 0.8rem;
+    }
+    footer strong { color: white; }
+  </style>
+</head>
+<body>
+
+<!-- ── NAVBAR ── -->
+<nav class="navbar">
+  <a href="index.html" class="navbar-brand">
+    <div class="logo-icon">UT</div>
+    <div>
+      <span>SITTA</span>
+      <small>Universitas Terbuka</small>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="index.html"    class="nav-link active">🏠 Beranda</a>
+    <a href="stok.html"     class="nav-link">📦 Stok Bahan Ajar</a>
+    <a href="tracking.html" class="nav-link">🚚 Tracking DO</a>
+  </div>
+</nav>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">⚡ Tugas Praktik 2 – Vue.js</div>
+    <h1>Sistem Informasi <span>Tiras & Transaksi</span> Bahan Ajar</h1>
+    <p>
+      Platform digital untuk mengelola stok, pemesanan, dan distribusi bahan ajar
+      Universitas Terbuka secara efisien dan terukur.
+    </p>
+
+    <div class="hero-cards">
+      <a href="stok.html" class="hero-card">
+        <div class="hero-card-icon">📦</div>
+        <h3>Stok Bahan Ajar</h3>
+        <p>Pantau ketersediaan, pesan, dan kelola inventaris bahan ajar per program studi.</p>
+        <span class="arrow">Buka Halaman →</span>
+      </a>
+      <a href="tracking.html" class="hero-card">
+        <div class="hero-card-icon">🚚</div>
+        <h3>Tracking DO</h3>
+        <p>Lacak status Delivery Order dan perjalanan bahan ajar ke seluruh UPBJJ.</p>
+        <span class="arrow">Buka Halaman →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FITUR ── -->
+<section class="info-section">
+  <h2>Fitur Utama Aplikasi</h2>
+  <div class="feature-grid">
+    <div class="feature-card">
+      <div class="feature-icon">🔍</div>
+      <h4>Pencarian & Filter Dinamis</h4>
+      <p>Cari bahan ajar berdasarkan judul, kode, atau program studi dengan hasil real-time.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">📊</div>
+      <h4>Dashboard Statistik</h4>
+      <p>Ringkasan stok tersedia, hampir habis, dan habis dalam satu tampilan.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🛒</div>
+      <h4>Form Pemesanan</h4>
+      <p>Buat pesanan bahan ajar dengan validasi input langsung dan update stok otomatis.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🗺️</div>
+      <h4>Timeline Pengiriman</h4>
+      <p>Visualisasi tahapan pengiriman DO dari pemesanan hingga diterima UPBJJ.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">👁️</div>
+      <h4>Vue.js Reactivity</h4>
+      <p>Dibangun dengan Vue.js 3 Composition + Options API, v-bind, v-model, computed, dan watcher.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">🔔</div>
+      <h4>Notifikasi Toast</h4>
+      <p>Feedback aksi pengguna melalui notifikasi yang muncul otomatis dan hilang sendiri.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer>
+  <strong>SITTA UT</strong> – Tugas Praktik 2 Vue.js &nbsp;|&nbsp;
+  Referensi: Sufandi et al. (2021, 2022) &nbsp;|&nbsp;
+  Universitas Terbuka
+</footer>
+
+</body>
+</html>
